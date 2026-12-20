@@ -6,6 +6,8 @@ Anyone can download standard K7. Use fictional records for evaluation. If your c
 
 [Setup guide](https://xn--yda.online/docs.html#company) · [Database options](https://xn--yda.online/docs.html#database) · [App integration](https://xn--yda.online/docs.html#integration) · [Required credit](#required-credit)
 
+[After installation](https://xn--yda.online/docs.html#handover) · [Lost or damaged files](https://xn--yda.online/docs.html#recovery) · [Privacy Policy](https://xn--yda.online/privacy.html) · [Terms and Conditions](https://xn--yda.online/terms.html)
+
 ## Set up a company
 
 1. **Verify your domain.** [Prepare a domain request](https://xn--yda.online/#start) and share the message through your agreed private channel. Ask your company administrator if you do not have a verified operator. Your DNS administrator adds the supplied TXT record. Wait for the operator to confirm the match. [Read the DNS guide](https://xn--yda.online/docs.html#verify).
@@ -28,6 +30,14 @@ This checksum identifies the ZIP only. The release.dot fingerprint used during a
 ## After activation
 
 [Try one fictional account](https://xn--yda.online/docs.html#trial) before connecting your application. Keep the customer’s six private parts on their device. Send only the matching `.vdb` for a record through the agreed private channel. [Check a mismatch or missing file](https://xn--yda.online/docs.html#help).
+
+## Which file goes to the customer?
+
+1. The company verifies the account and gives the customer one personal setup page such as `first.html`. Compare its fingerprint independently.
+2. The customer keeps the page, box number, PIN, mirror order, ten symbols and one `.dots` file or all six `.dot` parts private. Return only the matching `.vdb` and confirm its fingerprint separately.
+3. For a joint review, agree on the information to show. The customer opens the matching pair locally. For a change, the customer sends a new share. The company must verify approval and the previous revision before it accepts the update.
+
+**No private file reset.** Back up your private set separately from the share. If the last copy of a required part is lost, ā.online and your company cannot recreate it. A wrong PIN or a damaged file can block opening. It does not erase saved originals. A complete copy can still open offline.
 
 ## Required credit
 
